@@ -24,7 +24,7 @@ export default function Launches({
   });
 
   if (loading) return <span>Loading...</span>;
-  if (error) return <span>{error}</span>;
+  if (error) return <span>{error.message}</span>;
 
   const {
     launchesPastResult: {

@@ -21,7 +21,7 @@ export default function Mission({
   });
 
   if (loading) return <span>Loading...</span>;
-  if (error) return <span>{error}</span>;
+  if (error) return <span>{error.message}</span>;
 
   const {
     mission: { name, description, manufacturers, twitter, website, wikipedia },
