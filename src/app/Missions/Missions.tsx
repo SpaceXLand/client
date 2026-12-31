@@ -24,7 +24,7 @@ export default function Missions({
   });
 
   if (loading) return <span>Loading...</span>;
-  if (error) return <span>{error}</span>;
+  if (error) return <span>{error.message}</span>;
 
   const {
     missionsResult: {

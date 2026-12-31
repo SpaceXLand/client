@@ -21,7 +21,7 @@ export default function Launch({
   });
 
   if (loading) return <span>Loading...</span>;
-  if (error) return <span>{error}</span>;
+  if (error) return <span>{error.message}</span>;
 
   const {
     launch: { name, date, details, success, rocket, links },
